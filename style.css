@@ -1,0 +1,152 @@
+/* === Typography === */
+body {
+    font-family: Poppins, sans-serif;
+    color: #d81135;
+}
+
+p {
+    color: #d83653;
+    text-align: center;
+}
+
+h1 {
+   text-align: center; 
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #d81135;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav i {
+    font-size: 18px;
+}
+
+nav a:hover, nav i:hover {
+    color: #b50e2e;
+    transition: color 0.3s ease;
+    transform: scale(1.2);
+}
+
+h2 {
+    font-style: italic;
+}
+
+button {
+    background-color: #f4c1c7;
+    border: none;
+    padding: 10px 20px;
+    color: #d81135;
+    font-weight: bold;
+    cursor: pointer;
+    width: 140px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+button:hover {
+    background-color: #d81135;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+
+
+/* === Backgrounds === */
+
+body {
+    background-color: #ffffff;
+}
+
+header {
+    background-color: #f4c1c7;
+    padding: 20px 0;
+}
+
+#container {
+    background-color:#ffeeee;
+}
+
+/* === Box Model === */
+
+#container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 130px;
+}
+
+/* === Layout === */
+
+#header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 0 20px;
+
+}
+
+h2 {
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+
+h2 i {
+    margin: 0 10px;
+}
+
+#product-list {
+    display: grid;
+    grid-template-columns: repeat(3, 250px);
+    gap: 40px 60px;
+    max-width: 900px;
+    margin: 0 auto;
+    justify-content: center;
+    padding-bottom: 40px;
+}
+
+#product-list figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#product-list figcaption {
+    margin: 10px;
+    text-align: center;
+}
+
+#product-list img {
+    width: 200px;
+}
+
+
+#footer-content {
+    background-color: #f4c1c7;
+    color: #d81135;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.logo img, logo {
+    width: 130px;
+}
+
+/* === Responsive === */
+
+img, video, iframe {
+    max-width: 100%;
+    height: auto;
+}
+
+.menu {
+    display: none;
+}
